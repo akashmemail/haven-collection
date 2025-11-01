@@ -1,0 +1,306 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  max-width: 1600px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* section 1 css */
+.contenar1 {
+  display: flex;
+  justify-content: space-around;
+  background-color: #eac6f8;
+  padding: 30px;
+}
+.contenar1 .hedar-image1 img {
+  width: 600px;
+}
+.hedar h3 {
+  font-family: cursive;
+  font-size: 3rem;
+}
+.hedar h1 {
+  font-size: 5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: normal;
+  width: 400px;
+  margin-top: 50px;
+}
+.hedar h4 {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+/* section 1 end */
+
+/* section 2  start */
+.contenar2 {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.title h1 {
+  font-size: 4rem;
+  width: 450px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: normal;
+}
+.title p {
+  width: 450px;
+  margin-top: 30px;
+  font-size: 20px;
+  text-align: center;
+}
+.title-image img {
+  width: 400px;
+  border-radius: 20px;
+}
+/* section 2 end  */
+
+/* section 3 start */
+
+.contenar3 {
+  padding: 20px;
+  background-color: #f7d6fd;
+}
+.contenar3 .haven {
+  text-align: center;
+  font-size: 3rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: normal;
+}
+.card {
+  display: flex;
+  justify-content: space-around;
+}
+.card1 {
+  width: 300px;
+  height: 500px;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 5%;
+}
+.card1 img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+.card1 p {
+  margin-top: 20px;
+  width: 250px;
+}
+.card h2 {
+  margin-top: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: normal;
+  width: 250px;
+}
+.icon {
+  text-align: end;
+  padding: 20px;
+  margin-top: 29px;
+}
+
+/* section 3 end  */
+
+/* section 4 start  */
+.contenar4 {
+  display: flex;
+  justify-content: space-around;
+  gap: 60px;
+  padding: 20px;
+}
+.card40 {
+  background-color: #eafeb7;
+  border-radius: 30px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.card41 {
+  background-color: #f7d6fd;
+  border-radius: 30px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.card41 p {
+  margin-top: 20px;
+  width: 400px;
+}
+.card41 h2 {
+  width: 500px;
+}
+
+.card42 {
+  background-color: #bee2fe;
+  border-radius: 30px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.card42 p {
+  margin-top: 20px;
+  width: 400px;
+}
+.card40 p {
+  width: 500px;
+  margin-top: 20px;
+}
+.questions h2 {
+  font-size: 3rem;
+  width: 300px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: normal;
+}
+.questions img {
+  height: 300px;
+  margin-top: 30px;
+}
+.questions2 {
+  gap: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* section 4 end  */
+
+/* section 5 start  */
+.contenar5 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #d2efd6;
+  padding: 20px;
+}
+.contenar5 h2 {
+  font-size: 5rem;
+  width: 500px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: normal;
+}
+.fotter {
+  margin-top: 30px;
+  width: 500px;
+  height: 300px;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  line-height: 3;
+  font-size: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* section 5 end */
+
+@media (max-width: 768px) {
+  /* section 1 */
+  .contenar1 {
+    display: flex;
+    flex-direction: column;
+  }
+  .hedar h1 {
+    font-size: 3rem;
+    width: 300px;
+  }
+  .contenar1 .hedar-image1 img {
+    width: 300px;
+    height: 300px;
+  }
+  /* section 1 end */
+
+  /* section 2 start */
+  .contenar2 {
+    display: flex;
+    flex-direction: column;
+  }
+  .contenar2 .title h1 {
+    font-size: 2.6rem;
+    width: 300px;
+  }
+  .contenar2 .title p {
+    width: 300px;
+    font-size: 1.9rem;
+  }
+  .contenar2 .title-image img {
+    width: 300px;
+    height: 300px;
+  }
+  /* section 2 end */
+
+  /* section 3 start */
+  .contenar3 {
+    display: flex;
+    flex-direction: column;
+  }
+  .contenar3 .haven h1 {
+    font-size: 2rem;
+  }
+  .contenar3 .card {
+    display: flex;
+    flex-direction: column;
+  }
+  .contenar3 .icon {
+    padding: 5px;
+  }
+
+  /* section 3 end  */
+
+  /* section 4 start */
+  .contenar4 {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .questions img {
+    width: 300px;
+    height: 300px;
+  }
+  .questions2 {
+    display: flex;
+    flex-direction: column;
+  }
+  .card40 p {
+    width: 300px;
+    line-height: 2;
+  }
+  .card41 p {
+    width: 300px;
+    line-height: 2;
+  }
+
+  .card41 h2 {
+    width: 300px;
+  }
+  .card42 p {
+    width: 300px;
+    line-height: 2;
+  }
+  /* section 4 end */
+  /* section 5 start */
+  .contenar5 h2 {
+    font-size: 2.5rem;
+    width: 300px;
+  }
+
+  .fotter {
+    width: 300px;
+
+    font-size: 1rem;
+  }
+
+  /* section 5 end */
+}
